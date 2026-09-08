@@ -5,207 +5,120 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ombre Saharienne</title>
-
-    <!-- C'est ici qu'on met le CSS directement dans le fichier HTML -->
-    <style>
-        :root {
-            --primary-color: #3d0323;
-            --primary-hover: #b48a3b;
-            --text-color: #161718;
-            --bg-color: #343536;
-            --card-bg: #ffffff;
-            --border-color: #47494c;
-            --radius: 8px;
-            --transition: all 0.3s ease;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        .main-header {
-            background-color: var(--card-bg);
-            border-bottom: 1px solid var(--border-color);
-            padding: 1.5rem 2rem;
-            text-align: center;
-        }
-
-        .main-header h1 {
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-        }
-
-        .main-nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-        }
-
-        .main-nav a {
-            text-decoration: none;
-            color: var(--text-color);
-            font-weight: 600;
-            transition: var(--transition);
-        }
-
-        .main-nav a:hover {
-            color: var(--primary-color);
-        }
-
-        main {
-            flex: 1;
-            width: 100%;
-            max-width: 1440px;
-            min-width: 360px;
-            margin: 0 auto;
-            padding: 2rem 1rem;
-        }
-
-        .services-section h2 {
-            font-size: 1.5rem;
-            margin-bottom: 1.5rem;
-            text-align: center;
-        }
-
-        .services-grid {
-            list-style: none;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .service-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius);
-            padding: 1.5rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-            transition: var(--transition);
-        }
-
-        .service-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-            border-color: var(--primary-color);
-        }
-
-        .service-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .service-card p {
-            font-size: 0.95rem;
-            color: #4b5563;
-            margin-bottom: 1rem;
-            flex-grow: 1;
-        }
-
-        .service-details {
-            display: block;
-            font-size: 0.85rem;
-            font-weight: bold;
-            color: var(--primary-color);
-            margin-bottom: 1.25rem;
-        }
-
-        .btn-reserve {
-            display: inline-block;
-            text-align: center;
-            background-color: var(--primary-color);
-            color: #ffffff;
-            text-decoration: none;
-            padding: 0.6rem 1rem;
-            border-radius: var(--radius);
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: var(--transition);
-        }
-
-        .btn-reserve:hover {
-            background-color: var(--primary-hover);
-        }
-
-        .main-footer {
-            background-color: var(--card-bg);
-            border-top: 1px solid var(--border-color);
-            text-align: center;
-            padding: 1.5rem;
-            font-size: 0.85rem;
-            color: #6b7280;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <header class="main-header">
-        <h1>Bienvenue sur notre plateforme de services !</h1>
+        <h1>Ombre Saharienne</h1>
+        <p>Votre plateforme de services de confiance</p>
         <nav class="main-nav">
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="services.html">Catalogue</a></li>
-                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Catalogue</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="services-section">
-            <h2>Nos services principaux</h2>
-            <ul class="services-grid">
-                <li class="service-card">
-                    <h3>Salon de coiffure</h3>
-                    <p>Coiffures mixtes, tresses, soins capillaires, coupes sur mesure et autres.</p>
-                    <span class="service-details">Durée : 1H - Prix : 15 000 FCFA</span>
-                    <a href="#" class="btn-reserve">Réserver</a>
-                </li>
-                <li class="service-card">
-                    <h3>Photographe professionnel</h3>
-                    <p>Sessions de shooting portrait, événements et couverture de projets.</p>
-                    <span class="service-details">Durée : 2H - Prix : 40 000 FCFA</span>
-                    <a href="#" class="btn-reserve">Réserver</a>
-                </li>
-                <li class="service-card">
-                    <h3>Cabinet de consultation</h3>
-                    <p>Conseils et accompagnement personnalisé en entreprise ou personnel.</p>
-                    <span class="service-details">Durée : 1H30 - Prix : 25 000 FCFA</span>
-                    <a href="#" class="btn-reserve">Réserver</a>
-                </li>
-                <li class="service-card">
-                    <h3>Consultant technique</h3>
-                    <p>Expertise en développement web, audit de code et solutions logicielles.</p>
-                    <span class="service-details">Durée : 1H - Prix : 30 000 FCFA</span>
-                    <a href="#" class="btn-reserve">Réserver</a>
-                </li>
-                <li class="service-card">
-                    <h3>Service de réparation</h3>
-                    <p>Dépannage informatique, smartphones et petit électroménager.</p>
-                    <span class="service-details">Durée : Variable - Prix : Sur devis</span>
-                    <a href="#" class="btn-reserve">Réserver</a>
-                </li>
+
+        <section id="accueil">
+            <h2>Bienvenue sur notre plateforme</h2>
+            <p>
+                Ombre Saharienne vous propose une sélection de services professionnels
+                de qualité : beauté, photographie, conseil, technique et réparation.
+            </p>
+            <p>
+                <a href="#services" class="btn-reserve">Découvrir tous nos services</a>
+            </p>
+
+            <h3>Pourquoi nous choisir ?</h3>
+            <ul>
+                <li>Professionnels qualifiés et expérimentés</li>
+                <li>Tarifs transparents</li>
+                <li>Réservation simple et rapide</li>
+                <li>Service client réactif</li>
             </ul>
         </section>
+
+        <section id="services" class="services-section">
+            <h2>Nos services</h2>
+            <p>Voici la liste de nos prestations (nom, description, durée et prix indicatif).</p>
+
+            <!-- Conteneur vide : les cartes sont générées par JavaScript -->
+            <ul class="services-grid" id="services-container">
+                <!-- Les services apparaîtront ici dynamiquement -->
+            </ul>
+        </section>
+
+        <section id="reservation">
+            <h2>Formulaire de réservation</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="service">Service souhaité :</label>
+                    <select id="service" name="service" required>
+                        <option value="">-- Choisir un service --</option>
+                        <option value="coiffure">Salon de coiffure</option>
+                        <option value="photo">Photographe professionnel</option>
+                        <option value="consultation">Cabinet de consultation</option>
+                        <option value="technique">Consultant technique</option>
+                        <option value="reparation">Service de réparation</option>
+                        <option value="maquillage">Maquillage professionnel</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="date">Date souhaitée :</label>
+                    <input type="date" id="date" name="date" required>
+                </p>
+                <p>
+                    <label for="heure">Heure :</label>
+                    <input type="time" id="heure" name="heure" required>
+                </p>
+                <p>
+                    <label for="nom">Nom complet :</label>
+                    <input type="text" id="nom" name="nom" required>
+                </p>
+                <p>
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </p>
+                <p>
+                    <button type="submit">Confirmer la réservation</button>
+                </p>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="contact-nom">Nom complet :</label>
+                    <input type="text" id="contact-nom" name="nom" required>
+                </p>
+                <p>
+                    <label for="contact-email">Email :</label>
+                    <input type="email" id="contact-email" name="email" required>
+                </p>
+                <p>
+                    <label for="contact-message">Message :</label>
+                    <textarea id="contact-message" name="message" rows="5" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">Envoyer</button>
+                </p>
+            </form>
+        </section>
+
     </main>
 
     <footer class="main-footer">
-        <p>&copy; 2026 - Ombre Saharienne. Tous droits réservés.</p>
+        <p>&copy; 2026 – Ombre Saharienne. Tous droits réservés.</p>
     </footer>
+
+    <script src="moov.js"></script>
 </body>
 
 </html>
